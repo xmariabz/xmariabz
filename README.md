@@ -1,42 +1,41 @@
 <div align="center">
-<h1>Hi, I'm Maria Fernanda!</h1>
-<strong>Software Engineering Student | Backend Developer</strong>
+<h1>Olá, eu sou Maria Fernanda!</h1>
+<strong>Estudante de Engenharia de Software | Desenvolvedora Back-end</strong>
 </div>
 
-<h3>About me</h3>
+<h3>Sobre mim</h3>
 
 - Software Engineering student
 - Full Stack Development Intern
 - Focused on Backend Development
 - Interested in Software Architecture and Artificial Intelligence
 
-<h3>Experience</h3>
+<h3>Experiência profissional</h3>
 
-<strong>Full Stack Development Intern</strong><br>
-Intactus Projetos e Sistemas | May 2025 - Present
+<strong>Estagiária de Desenvolvimento Full Stack</strong><br>
+Intactus Projetos e Sistemas | Maio de 2025 - Atual
 
 <p>
-Working on the development and maintenance of corporate software systems, with a primary focus on backend development using C# and .NET.
+Atuação no desenvolvimento e na manutenção de sistemas corporativos, com foco principal em desenvolvimento back-end utilizando C# e .NET.
 </p>
 
 <ul>
-<li>Development and maintenance of REST APIs and application endpoints.</li>
-<li>Implementation and maintenance of business rules and application workflows.</li>
-<li>Database queries, stored procedures and data persistence using SQL Server.</li>
-<li>Integration between application services and external systems.</li>
-<li>Work with layered architecture, DTOs, repositories and query handlers.</li>
-<li>Bug investigation, debugging and troubleshooting across backend and database layers.</li>
-<li>Participation in code reviews, Pull Requests and version control using Git and Azure DevOps.</li>
-<li>Frontend contributions using JavaScript and CSHTML when required.</li>
+<li>Desenvolvimento e manutenção de APIs REST e endpoints da aplicação.</li>
+<li>Implementação e manutenção de regras de negócio e fluxos da aplicação.</li>
+<li>Consultas ao banco de dados, procedures e persistência de dados utilizando SQL Server.</li>
+<li>Integração entre serviços da aplicação e sistemas externos.</li>
+<li>Trabalho com arquitetura em camadas, DTOs, repositórios e query handlers.</li>
+<li>Investigação de erros, depuração e resolução de problemas nas camadas de back-end e banco de dados.</li>
+<li>Participação em revisões de código, Pull Requests e controle de versão utilizando Git e Azure DevOps.</li>
+<li>Contribuições no front-end utilizando JavaScript e CSHTML quando necessário.</li>
 </ul>
 
-
-<h3>Connect with me</h3>
+<h3>Conecte-se comigo</h3>
 
 <a href="https://www.linkedin.com/in/maria-fernanda-bronzoni">LinkedIn</a> |
 <a href="https://github.com/Maria-Fernanda-Bronzoni">GitHub</a>
 
-<h3>Technologies &amp; Tools</h3>
+<h3>Tecnologias e ferramentas</h3>
 
 <div align="left">
 <img src="https://skillicons.dev/icons?i=cs" height="32" alt="C#" title="C#"/> &nbsp; <img src="https://skillicons.dev/icons?i=java" height="32" alt="Java" title="Java"/> &nbsp; <img src="https://skillicons.dev/icons?i=js" height="32" alt="JavaScript" title="JavaScript"/> &nbsp; <img src="https://skillicons.dev/icons?i=python" height="32" alt="Python" title="Python"/> &nbsp; <img src="https://skillicons.dev/icons?i=html" height="32" alt="HTML5" title="HTML5"/> &nbsp; <img src="https://skillicons.dev/icons?i=css" height="32" alt="CSS3" title="CSS3"/> &nbsp; <img src="https://skillicons.dev/icons?i=dotnet" height="32" alt=".NET" title=".NET"/> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="32" alt="ASP.NET Core" title="ASP.NET Core"/><br>
