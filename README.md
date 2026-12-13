@@ -3,8 +3,6 @@
 <strong>Software Engineering Student | Backend Developer</strong>
 </div>
 
-<img align="right" width="55%" src="./assets/duck.gif" alt="Animated duck" />
-
 <h3>About me</h3>
 
 - Software Engineering student
@@ -18,8 +16,7 @@
 Intactus Projetos e Sistemas | May 2025 - Present
 
 <p>
-Working on the development and maintenance of corporate software systems, 
-with a primary focus on backend development using C# and .NET.
+Working on the development and maintenance of corporate software systems, with a primary focus on backend development using C# and .NET.
 </p>
 
 <ul>
