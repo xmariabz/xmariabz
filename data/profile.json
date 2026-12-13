@@ -24,7 +24,7 @@
     "languages": ["C#", "Java", "JavaScript", "Python"],
     "frontend": ["HTML5", "CSS3"],
     "backend": [".NET", "ASP.NET Core", "FastAPI"],
-    "api": ["REST API", "Swagger"],
+    "api": ["Swagger"],
     "database": ["SQL Server", "MongoDB"],
     "tools": [
       "Git",
