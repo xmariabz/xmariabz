@@ -1,15 +1,12 @@
-<table width="100%">
+<table width="100%" border="0" cellpadding="0" cellspacing="0">
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="left">
 
-<table width="100%">
-<tr>
-<td align="center">
-<h1>Hi, I'm Maria Fernanda!</h1>
+<h1 align="center">Hi, I'm Maria Fernanda!</h1>
+
+<p align="center">
 <strong>Software Engineering Student | Backend Developer</strong>
-</td>
-</tr>
-</table>
+</p>
 
 <h3>About me</h3>
 
@@ -46,10 +43,9 @@ with a primary focus on backend development using C# and .NET.
 $technology_icons
 
 </td>
+<td width="50%" valign="middle" align="center">
 
-<td width="50%" align="center" valign="middle">
-
-<img src="./assets/duck.gif" width="100%" alt="Animated illustration"/>
+<img src="./assets/duck.gif" width="100%" alt="Animated duck"/>
 
 </td>
 </tr>
