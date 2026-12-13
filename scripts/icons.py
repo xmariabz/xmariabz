@@ -19,7 +19,6 @@ SKILL_ICONS = {
     "Azure": "azure",
 }
 
-
 DEVICON_ICONS = {
     "SQL Server": (
         "https://upload.wikimedia.org/wikipedia/commons/"
@@ -31,8 +30,8 @@ DEVICON_ICONS = {
         "icons/dotnetcore/dotnetcore-original.svg"
     ),
     "Swagger": (
-    "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/"
-    "icons/swagger/swagger-original.svg"
+        "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/"
+        "icons/swagger/swagger-original.svg"
     ),
     "Azure DevOps": (
         "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/"
@@ -40,52 +39,44 @@ DEVICON_ICONS = {
     ),
 }
 
-
-BADGE_ICONS = {
+GRAPHIC_ICONS = {
     "OpenAI": (
-        "https://img.shields.io/badge/OpenAI-412991"
-        "?style=for-the-badge&logo=openai&logoColor=white"
+        "https://cdn.jsdelivr.net/gh/glincker/thesvg@main/"
+        "public/icons/openai/default.svg"
     ),
-    "Claude": (
-        "https://img.shields.io/badge/Claude-D97757"
-        "?style=for-the-badge&logo=claude&logoColor=white"
-    ),
-    "REST API": (
-        "https://img.shields.io/badge/REST_API-78BCEB"
-        "?style=for-the-badge&labelColor=101D3A"
-    ),
+    "Claude": "https://cdn.simpleicons.org/claude/D97757",
 }
 
 
 def make_icon(name):
     if name in SKILL_ICONS:
         url = f"https://skillicons.dev/icons?i={SKILL_ICONS[name]}"
-        return (
-            f'<img src="{url}" height="48" '
-            f'alt="{name}" title="{name}"/>'
-        )
 
     elif name in DEVICON_ICONS:
         url = DEVICON_ICONS[name]
+
+    elif name in GRAPHIC_ICONS:
+        url = GRAPHIC_ICONS[name]
+
+    else:
+        badge_name = quote(name.replace(" ", "_"))
+        url = (
+            f"https://img.shields.io/badge/{badge_name}"
+            "-78BCEB?style=flat&labelColor=101D3A"
+        )
         return (
-            f'<img src="{url}" height="48" '
+            f'<img src="{url}" height="22" '
             f'alt="{name}" title="{name}"/>'
         )
 
-    elif name in BADGE_ICONS:
-        url = BADGE_ICONS[name]
+    if name == "OpenAI":
         return (
-            f'<img src="{url}" height="28" '
-            f'alt="{name}" title="{name}"/>'
+            f'<img src="{url}" height="32" '
+            f'alt="{name}" title="{name}" '
+            'style="filter: brightness(0) invert(1);"/>'
         )
-
-    badge_name = quote(name.replace(" ", "_"))
-    url = (
-        f"https://img.shields.io/badge/{badge_name}"
-        "-78BCEB?style=flat&labelColor=101D3A"
-    )
 
     return (
-        f'<img src="{url}" height="28" '
+        f'<img src="{url}" height="32" '
         f'alt="{name}" title="{name}"/>'
     )
