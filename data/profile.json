@@ -1,0 +1,56 @@
+{
+  "name": "Maria Fernanda Bronzoni",
+  "username": "Maria-Fernanda-Bronzoni",
+  "role": "Software Engineering Student",
+  "location": "Brazil",
+  "education": {
+    "course": "Software Engineering"
+  },
+  "about": [
+    "Software Engineering student",
+    "Full Stack Development Intern",
+    "Focused on Backend Development",
+    "Interested in Software Architecture and Artificial Intelligence"
+  ],
+  "experience": [
+    {
+      "role": "Full Stack Development Intern",
+      "company": "Intactus Projetos e Sistemas",
+      "start": "May 2025",
+      "description": "Working mainly with backend development, business rules, REST APIs, database queries, integrations and software maintenance."
+    }
+  ],
+  "technologies": {
+    "languages": ["C#", "Java", "JavaScript", "Python"],
+    "frontend": ["HTML5", "CSS3"],
+    "backend": [".NET", "ASP.NET Core", "FastAPI"],
+    "api": ["REST API", "Swagger"],
+    "database": ["SQL Server", "MongoDB"],
+    "tools": [
+      "Git",
+      "GitHub",
+      "VS Code",
+      "Visual Studio",
+      "PowerShell",
+      "Docker",
+      "Azure",
+      "Azure DevOps"
+    ],
+    "ai": ["Claude", "OpenAI"]
+  },
+  "currently_learning": [
+    "C# and .NET",
+    "Software Architecture",
+    "Artificial Intelligence"
+  ],
+  "interests": [
+    "Backend Development",
+    "Software Architecture",
+    "Artificial Intelligence",
+    "Cloud Computing"
+  ],
+  "contact": {
+    "github": "https://github.com/Maria-Fernanda-Bronzoni",
+    "linkedin": ""
+  }
+}
