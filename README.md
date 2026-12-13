@@ -1,4 +1,4 @@
-<img align="right" width="48%" src="./assets/duck.gif" alt="Animated duck" />
+<img align="right" width="38%" src="./assets/duck.gif" alt="Animated duck" style="margin-top: 100px;" />
 
 <div align="center">
 
@@ -14,27 +14,6 @@
 - Full Stack Development Intern
 - Focused on Backend Development
 - Interested in Software Architecture and Artificial Intelligence
-
-<h3>Experience</h3>
-
-<strong>Full Stack Development Intern</strong><br>
-Intactus Projetos e Sistemas | May 2025 - Present
-
-<p>
-Working on the development and maintenance of corporate software systems,
-with a primary focus on backend development using C# and .NET.
-</p>
-
-<ul>
-<li>Development and maintenance of REST APIs and application endpoints.</li>
-<li>Implementation of business rules and application workflows.</li>
-<li>Database queries, stored procedures and data persistence using SQL Server.</li>
-<li>Integration between application services and external systems.</li>
-<li>Work with layered architecture, DTOs, repositories and query handlers.</li>
-<li>Bug investigation, debugging and troubleshooting across backend and database layers.</li>
-<li>Code reviews, Pull Requests and version control using Git and Azure DevOps.</li>
-<li>Frontend contributions using JavaScript and CSHTML.</li>
-</ul>
 
 <h3>Connect with me</h3>
 
