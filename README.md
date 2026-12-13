@@ -1,5 +1,3 @@
-<img align="right" width="38%" src="./assets/duck.gif" alt="Animated duck" style="margin-top: 100px;" />
-
 <div align="center">
 
 <h1>Hi, I'm Maria Fernanda!</h1>
@@ -7,6 +5,8 @@
 <strong>Software Engineering Student | Backend Developer</strong>
 
 </div>
+
+<img align="right" width="38%" src="./assets/duck.gif" alt="Animated duck" />
 
 <h3>About me</h3>
 
