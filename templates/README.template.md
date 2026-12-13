@@ -1,16 +1,35 @@
 <div align="center">
-
 <h1>Hi, I'm Maria Fernanda!</h1>
-
 <strong>Software Engineering Student | Backend Developer</strong>
-
 </div>
 
-<img align="right" width="38%" src="./assets/duck.gif" alt="Animated duck" />
+<img align="right" width="55%" src="./assets/duck.gif" alt="Animated duck" />
 
 <h3>About me</h3>
 
 $about
+
+<h3>Experience</h3>
+
+<strong>Full Stack Development Intern</strong><br>
+Intactus Projetos e Sistemas | May 2025 - Present
+
+<p>
+Working on the development and maintenance of corporate software systems, 
+with a primary focus on backend development using C# and .NET.
+</p>
+
+<ul>
+<li>Development and maintenance of REST APIs and application endpoints.</li>
+<li>Implementation and maintenance of business rules and application workflows.</li>
+<li>Database queries, stored procedures and data persistence using SQL Server.</li>
+<li>Integration between application services and external systems.</li>
+<li>Work with layered architecture, DTOs, repositories and query handlers.</li>
+<li>Bug investigation, debugging and troubleshooting across backend and database layers.</li>
+<li>Participation in code reviews, Pull Requests and version control using Git and Azure DevOps.</li>
+<li>Frontend contributions using JavaScript and CSHTML when required.</li>
+</ul>
+
 
 <h3>Connect with me</h3>
 
