@@ -1,12 +1,12 @@
-<table width="100%" border="0" cellpadding="0" cellspacing="0">
-<tr>
-<td width="50%" valign="top" align="left">
+<img align="right" width="50%" src="./assets/duck.gif" alt="Animated duck"/>
 
-<h1 align="center">Hi, I'm Maria Fernanda!</h1>
+<div align="center">
 
-<p align="center">
+<h1>Hi, I'm Maria Fernanda!</h1>
+
 <strong>Software Engineering Student | Backend Developer</strong>
-</p>
+
+</div>
 
 <h3>About me</h3>
 
@@ -27,13 +27,13 @@ with a primary focus on backend development using C# and .NET.
 
 <ul>
 <li>Development and maintenance of REST APIs and application endpoints.</li>
-<li>Implementation and maintenance of business rules and application workflows.</li>
+<li>Implementation of business rules and application workflows.</li>
 <li>Database queries, stored procedures and data persistence using SQL Server.</li>
 <li>Integration between application services and external systems.</li>
 <li>Work with layered architecture, DTOs, repositories and query handlers.</li>
 <li>Bug investigation, debugging and troubleshooting across backend and database layers.</li>
-<li>Participation in code reviews, Pull Requests and version control using Git and Azure DevOps.</li>
-<li>Frontend contributions using JavaScript and CSHTML when required.</li>
+<li>Code reviews, Pull Requests and version control using Git and Azure DevOps.</li>
+<li>Frontend contributions using JavaScript and CSHTML.</li>
 </ul>
 
 <h3>Connect with me</h3>
@@ -43,13 +43,8 @@ with a primary focus on backend development using C# and .NET.
 
 <h3>Technologies &amp; Tools</h3>
 
-<table width="100%"><tr><td align="center"><img src="https://skillicons.dev/icons?i=cs" height="48" alt="C#" title="C#"/></td><td align="center"><img src="https://skillicons.dev/icons?i=java" height="48" alt="Java" title="Java"/></td><td align="center"><img src="https://skillicons.dev/icons?i=js" height="48" alt="JavaScript" title="JavaScript"/></td><td align="center"><img src="https://skillicons.dev/icons?i=python" height="48" alt="Python" title="Python"/></td><td align="center"><img src="https://skillicons.dev/icons?i=html" height="48" alt="HTML5" title="HTML5"/></td><td align="center"><img src="https://skillicons.dev/icons?i=css" height="48" alt="CSS3" title="CSS3"/></td><td align="center"><img src="https://skillicons.dev/icons?i=dotnet" height="48" alt=".NET" title=".NET"/></td><td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="48" alt="ASP.NET Core" title="ASP.NET Core"/></td></tr><tr><td align="center"><img src="https://skillicons.dev/icons?i=fastapi" height="48" alt="FastAPI" title="FastAPI"/></td><td align="center"><img src="https://img.shields.io/badge/REST_API-78BCEB?style=for-the-badge&labelColor=101D3A" height="28" alt="REST API" title="REST API"/></td><td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" height="48" alt="Swagger" title="Swagger"/></td><td align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Microsoft_SQL_Server_2025_icon.svg/250px-Microsoft_SQL_Server_2025_icon.svg.png" height="48" alt="SQL Server" title="SQL Server"/></td><td align="center"><img src="https://skillicons.dev/icons?i=mongodb" height="48" alt="MongoDB" title="MongoDB"/></td><td align="center"><img src="https://skillicons.dev/icons?i=git" height="48" alt="Git" title="Git"/></td><td align="center"><img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub" title="GitHub"/></td><td align="center"><img src="https://skillicons.dev/icons?i=vscode" height="48" alt="VS Code" title="VS Code"/></td></tr><tr><td align="center"><img src="https://skillicons.dev/icons?i=visualstudio" height="48" alt="Visual Studio" title="Visual Studio"/></td><td align="center"><img src="https://skillicons.dev/icons?i=powershell" height="48" alt="PowerShell" title="PowerShell"/></td><td align="center"><img src="https://skillicons.dev/icons?i=docker" height="48" alt="Docker" title="Docker"/></td><td align="center"><img src="https://skillicons.dev/icons?i=azure" height="48" alt="Azure" title="Azure"/></td><td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuredevops/azuredevops-original.svg" height="48" alt="Azure DevOps" title="Azure DevOps"/></td><td align="center"><img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" height="28" alt="Claude" title="Claude"/></td><td align="center"><img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" height="28" alt="OpenAI" title="OpenAI"/></td></tr></table>
-
-</td>
-<td width="50%" valign="middle" align="center">
-
-<img src="./assets/duck.gif" width="100%" alt="Animated duck"/>
-
-</td>
-</tr>
-</table>
+<div align="left">
+<img src="https://skillicons.dev/icons?i=cs" height="48" alt="C#" title="C#"/> &nbsp; <img src="https://skillicons.dev/icons?i=java" height="48" alt="Java" title="Java"/> &nbsp; <img src="https://skillicons.dev/icons?i=js" height="48" alt="JavaScript" title="JavaScript"/> &nbsp; <img src="https://skillicons.dev/icons?i=python" height="48" alt="Python" title="Python"/> &nbsp; <img src="https://skillicons.dev/icons?i=html" height="48" alt="HTML5" title="HTML5"/> &nbsp; <img src="https://skillicons.dev/icons?i=css" height="48" alt="CSS3" title="CSS3"/> &nbsp; <img src="https://skillicons.dev/icons?i=dotnet" height="48" alt=".NET" title=".NET"/> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="48" alt="ASP.NET Core" title="ASP.NET Core"/><br>
+<img src="https://skillicons.dev/icons?i=fastapi" height="48" alt="FastAPI" title="FastAPI"/> &nbsp; <img src="https://img.shields.io/badge/REST_API-78BCEB?style=for-the-badge&labelColor=101D3A" height="28" alt="REST API" title="REST API"/> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" height="48" alt="Swagger" title="Swagger"/> &nbsp; <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Microsoft_SQL_Server_2025_icon.svg/250px-Microsoft_SQL_Server_2025_icon.svg.png" height="48" alt="SQL Server" title="SQL Server"/> &nbsp; <img src="https://skillicons.dev/icons?i=mongodb" height="48" alt="MongoDB" title="MongoDB"/> &nbsp; <img src="https://skillicons.dev/icons?i=git" height="48" alt="Git" title="Git"/> &nbsp; <img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub" title="GitHub"/> &nbsp; <img src="https://skillicons.dev/icons?i=vscode" height="48" alt="VS Code" title="VS Code"/><br>
+<img src="https://skillicons.dev/icons?i=visualstudio" height="48" alt="Visual Studio" title="Visual Studio"/> &nbsp; <img src="https://skillicons.dev/icons?i=powershell" height="48" alt="PowerShell" title="PowerShell"/> &nbsp; <img src="https://skillicons.dev/icons?i=docker" height="48" alt="Docker" title="Docker"/> &nbsp; <img src="https://skillicons.dev/icons?i=azure" height="48" alt="Azure" title="Azure"/> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuredevops/azuredevops-original.svg" height="48" alt="Azure DevOps" title="Azure DevOps"/> &nbsp; <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" height="28" alt="Claude" title="Claude"/> &nbsp; <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" height="28" alt="OpenAI" title="OpenAI"/>
+</div>

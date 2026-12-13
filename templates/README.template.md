@@ -1,12 +1,12 @@
-<table width="100%" border="0" cellpadding="0" cellspacing="0">
-<tr>
-<td width="50%" valign="top" align="left">
+<img align="right" width="50%" src="./assets/duck.gif" alt="Animated duck"/>
 
-<h1 align="center">Hi, I'm Maria Fernanda!</h1>
+<div align="center">
 
-<p align="center">
+<h1>Hi, I'm Maria Fernanda!</h1>
+
 <strong>Software Engineering Student | Backend Developer</strong>
-</p>
+
+</div>
 
 <h3>About me</h3>
 
@@ -24,13 +24,13 @@ with a primary focus on backend development using C# and .NET.
 
 <ul>
 <li>Development and maintenance of REST APIs and application endpoints.</li>
-<li>Implementation and maintenance of business rules and application workflows.</li>
+<li>Implementation of business rules and application workflows.</li>
 <li>Database queries, stored procedures and data persistence using SQL Server.</li>
 <li>Integration between application services and external systems.</li>
 <li>Work with layered architecture, DTOs, repositories and query handlers.</li>
 <li>Bug investigation, debugging and troubleshooting across backend and database layers.</li>
-<li>Participation in code reviews, Pull Requests and version control using Git and Azure DevOps.</li>
-<li>Frontend contributions using JavaScript and CSHTML when required.</li>
+<li>Code reviews, Pull Requests and version control using Git and Azure DevOps.</li>
+<li>Frontend contributions using JavaScript and CSHTML.</li>
 </ul>
 
 <h3>Connect with me</h3>
@@ -41,12 +41,3 @@ with a primary focus on backend development using C# and .NET.
 <h3>Technologies &amp; Tools</h3>
 
 $technology_icons
-
-</td>
-<td width="50%" valign="middle" align="center">
-
-<img src="./assets/duck.gif" width="100%" alt="Animated duck"/>
-
-</td>
-</tr>
-</table>

@@ -11,18 +11,12 @@ def format_icons(items):
 
     for index in range(0, len(icons), columns):
         current = icons[index:index + columns]
-
-        cells = "".join(
-            f'<td align="center">{icon}</td>'
-            for icon in current
-        )
-
-        rows.append(f"<tr>{cells}</tr>")
+        rows.append(" &nbsp; ".join(current))
 
     return (
-        '<table width="100%">'
-        + "".join(rows)
-        + '</table>'
+        '<div align="left">\n'
+        + "<br>\n".join(rows)
+        + '\n</div>'
     )
 
 
