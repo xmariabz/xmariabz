@@ -1,4 +1,4 @@
-<img align="right" width="50%" src="./assets/duck.gif" alt="Animated duck"/>
+<img align="right" width="48%" src="./assets/duck.gif" alt="Animated duck" />
 
 <div align="center">
 
