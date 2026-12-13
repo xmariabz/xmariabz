@@ -4,7 +4,6 @@ from string import Template
 
 from scripts.formatters import format_icons, format_list
 
-
 ROOT_DIR = Path(__file__).resolve().parent.parent
 
 DATA_FILE = ROOT_DIR / "data" / "profile.json"
@@ -24,23 +23,20 @@ def generate_readme():
         template_content = file.read()
 
     technologies = profile["technologies"]
-    experience = profile["experience"][0]
+
+    all_technologies = (
+        technologies["languages"]
+        + technologies["frontend"]
+        + technologies["backend"]
+        + technologies["api"]
+        + technologies["database"]
+        + technologies["tools"]
+        + technologies["ai"]
+    )
 
     data = {
         "about": format_list(profile["about"]),
-        "language_icons": format_icons(technologies["languages"]),
-        "frontend_icons": format_icons(technologies["frontend"]),
-        "backend_icons": format_icons(technologies["backend"]),
-        "api_icons": format_icons(technologies["api"]),
-        "database_icons": format_icons(technologies["database"]),
-        "tool_icons": format_icons(technologies["tools"]),
-        "ai_icons": format_icons(technologies["ai"]),
-        "experience_role": experience["role"],
-        "company": experience["company"],
-        "experience_start": experience["start"],
-        "experience_description": experience["description"],
-        "learning_list": format_list(profile["currently_learning"]),
-        "interests": format_list(profile["interests"]),
+        "technology_icons": format_icons(all_technologies),
     }
 
     readme = Template(template_content).substitute(data)
