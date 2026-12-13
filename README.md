@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 <div align="center">
 
 # Maria Fernanda Bronzoni
@@ -109,6 +108,3 @@ Working mainly with backend development, business rules, REST APIs, database que
 <sub>Inspired by the Land of Ooo ❄️</sub>
 
 </div>
-=======
-# xmariab
->>>>>>> origin/main
