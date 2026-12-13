@@ -1,23 +1,23 @@
 {
   "name": "Maria Fernanda Bronzoni",
   "username": "Maria-Fernanda-Bronzoni",
-  "role": "Software Engineering Student",
-  "location": "Brazil",
+  "role": "Estudante de Engenharia de Software",
+  "location": "Brasil",
   "education": {
-    "course": "Software Engineering"
+    "course": "Engenharia de Software"
   },
   "about": [
-    "Software Engineering student",
-    "Full Stack Development Intern",
-    "Focused on Backend Development",
-    "Interested in Software Architecture and Artificial Intelligence"
+    "Estudante de Engenharia de Software",
+    "Estagiária de Desenvolvimento Full Stack",
+    "Com foco em desenvolvimento Back-end",
+    "Interessada em Arquitetura de Software e Inteligência Artificial"
   ],
   "experience": [
     {
-      "role": "Full Stack Development Intern",
+      "role": "Estagiária de Desenvolvimento Full Stack",
       "company": "Intactus Projetos e Sistemas",
-      "start": "May 2025",
-      "description": "Working mainly with backend development, business rules, REST APIs, database queries, integrations and software maintenance."
+      "start": "Maio de 2025",
+      "description": "Atuação principalmente no desenvolvimento back-end, regras de negócio, APIs REST, consultas ao banco de dados, integrações e manutenção de software."
     }
   ],
   "technologies": {
@@ -39,15 +39,15 @@
     "ai": ["Claude", "OpenAI"]
   },
   "currently_learning": [
-    "C# and .NET",
-    "Software Architecture",
-    "Artificial Intelligence"
+    "C# e .NET",
+    "Arquitetura de Software",
+    "Inteligência Artificial"
   ],
   "interests": [
-    "Backend Development",
-    "Software Architecture",
-    "Artificial Intelligence",
-    "Cloud Computing"
+    "Desenvolvimento Back-end",
+    "Arquitetura de Software",
+    "Inteligência Artificial",
+    "Computação em Nuvem"
   ],
   "contact": {
     "github": "https://github.com/Maria-Fernanda-Bronzoni",

@@ -5,10 +5,10 @@
 
 <h3>Sobre mim</h3>
 
-- Software Engineering student
-- Full Stack Development Intern
-- Focused on Backend Development
-- Interested in Software Architecture and Artificial Intelligence
+- Estudante de Engenharia de Software
+- Estagiária de Desenvolvimento Full Stack
+- Com foco em desenvolvimento Back-end
+- Interessada em Arquitetura de Software e Inteligência Artificial
 
 <h3>Experiência profissional</h3>
 
